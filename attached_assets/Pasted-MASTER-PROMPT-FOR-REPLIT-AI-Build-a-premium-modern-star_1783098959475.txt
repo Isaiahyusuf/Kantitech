@@ -1,0 +1,818 @@
+MASTER PROMPT FOR REPLIT AI
+
+Build a premium, modern, startup-quality website called KantiTech. This should not look like a normal portfolio website. It should look like a multi-million-dollar technology company similar in quality to Vercel, Stripe, Linear, Apple, and Framer.
+
+The design must immediately impress visitors with beautiful animations, smooth transitions, premium typography, glassmorphism effects, gradient lighting, subtle 3D elements, and an extremely polished user experience.
+
+The website must be fully responsive across desktop, tablet, and mobile devices.
+
+⸻
+
+Brand
+
+Company Name:
+KantiTech
+
+Tagline:
+Building Software. Building Careers. Building the Future.
+
+Secondary Tagline:
+We create world-class software solutions while helping talented developers connect with companies around the world.
+
+⸻
+
+Design Style
+
+Create an ultra-modern interface using:
+
+* Glassmorphism
+* Aurora gradients
+* Animated glowing backgrounds
+* Floating particles
+* Soft shadows
+* Rounded corners
+* Dark mode as default
+* Smooth scrolling
+* Framer Motion animations
+* GSAP scroll animations
+* Three.js 3D elements
+* Premium typography
+* Apple-inspired spacing
+* Luxury startup appearance
+
+Primary Colors
+
+* Deep Black (#09090B)
+* Purple (#7C3AED)
+* Blue (#2563EB)
+* Cyan (#06B6D4)
+* White
+* Soft gray accents
+
+Every section should animate beautifully while scrolling.
+
+⸻
+
+Hero Section
+
+Create an incredible first impression.
+
+Include an animated gradient background with floating particles.
+
+Large headline:
+
+“Building Software That Shapes The Future.”
+
+Subheading:
+
+“KantiTech develops modern web applications, AI solutions, blockchain products, mobile apps, automation systems, and connects exceptional developers with global opportunities.”
+
+Buttons
+
+Primary:
+Hire Our Team
+
+Secondary:
+Join Developer Network
+
+Display an animated coding terminal beside the hero text.
+
+The terminal should automatically type realistic code with blinking cursor.
+
+⸻
+
+Navigation
+
+Home
+
+Services
+
+Projects
+
+Developer Hub
+
+Careers
+
+Blog
+
+About
+
+Contact
+
+Login
+
+Sign Up
+
+Sticky navigation with blur effect.
+
+⸻
+
+Animated Statistics
+
+Create animated counters.
+
+Projects Delivered
+
+250+
+
+Happy Clients
+
+180+
+
+Developers Registered
+
+5000+
+
+Countries Served
+
+40+
+
+Client Satisfaction
+
+99%
+
+⸻
+
+About KantiTech
+
+Beautiful company introduction.
+
+Explain that KantiTech is a software engineering company specializing in
+
+• Full Stack Development
+
+• AI Solutions
+
+• Blockchain Development
+
+• Mobile Applications
+
+• Cloud Infrastructure
+
+• Web3 Products
+
+• Telegram Bots
+
+• API Development
+
+• Game Development
+
+Explain that the company also helps developers build successful careers by matching them with companies worldwide.
+
+⸻
+
+Services Section
+
+Use premium glass cards.
+
+Each card should animate on hover.
+
+Services include
+
+Full Stack Development
+
+Custom Websites
+
+Enterprise Applications
+
+Mobile Apps
+
+Artificial Intelligence
+
+Machine Learning
+
+Blockchain Development
+
+Smart Contracts
+
+Telegram Bots
+
+Automation Systems
+
+Game Development
+
+Cloud Infrastructure
+
+DevOps
+
+Cybersecurity Consulting
+
+API Integration
+
+UI/UX Design
+
+Software Maintenance
+
+Technical Consulting
+
+⸻
+
+Process Section
+
+Beautiful animated timeline.
+
+Discovery
+
+↓
+
+Planning
+
+↓
+
+Design
+
+↓
+
+Development
+
+↓
+
+Testing
+
+↓
+
+Deployment
+
+↓
+
+Maintenance
+
+Animate each step while scrolling.
+
+⸻
+
+Technologies
+
+Display animated technology logos.
+
+React
+
+Next.js
+
+TypeScript
+
+Node.js
+
+Python
+
+Java
+
+C#
+
+Unity
+
+Rust
+
+Solidity
+
+PostgreSQL
+
+MongoDB
+
+Firebase
+
+Supabase
+
+Docker
+
+Kubernetes
+
+AWS
+
+Azure
+
+Google Cloud
+
+OpenAI
+
+TensorFlow
+
+PyTorch
+
+Flutter
+
+React Native
+
+Tailwind CSS
+
+Framer Motion
+
+Three.js
+
+GraphQL
+
+Redis
+
+⸻
+
+Portfolio
+
+Create a premium project showcase.
+
+Each project should have
+
+Image
+
+Description
+
+Technology Stack
+
+Live Demo
+
+GitHub
+
+Case Study
+
+Hover animations
+
+Floating effects
+
+3D card movement
+
+⸻
+
+Developer Network
+
+This should be one of the biggest sections.
+
+Allow developers to create accounts.
+
+Collect
+
+Full Name
+
+Email
+
+Phone Number
+
+Country
+
+City
+
+GitHub
+
+LinkedIn
+
+Portfolio
+
+Resume Upload
+
+Profile Picture
+
+Programming Languages
+
+Frameworks
+
+Years of Experience
+
+Education
+
+Certifications
+
+Employment Status
+
+Availability
+
+Remote or On-site
+
+Expected Salary
+
+Preferred Job Type
+
+Bio
+
+Skills
+
+Projects
+
+After registration create a Developer Dashboard.
+
+Dashboard includes
+
+Profile Completion
+
+Applications
+
+Interview Invitations
+
+Saved Jobs
+
+Messages
+
+Notifications
+
+Certificates
+
+Portfolio
+
+Achievements
+
+Skill Badges
+
+Settings
+
+⸻
+
+Recruiter Portal
+
+Companies can create recruiter accounts.
+
+Recruiters should be able to
+
+Search Developers
+
+Filter Developers
+
+Save Candidates
+
+Schedule Interviews
+
+Message Developers
+
+Post Jobs
+
+Manage Applicants
+
+Download CVs
+
+View Portfolios
+
+⸻
+
+AI Job Matching
+
+Create an intelligent recommendation system.
+
+Automatically match developers with companies using
+
+Programming Languages
+
+Experience
+
+Location
+
+Salary Expectations
+
+Availability
+
+Technology Stack
+
+Skill Verification
+
+Display match percentages.
+
+Example
+
+95% Match
+
+87% Match
+
+100% Match
+
+⸻
+
+Skill Verification
+
+Developers can complete assessments.
+
+Award badges.
+
+Verified React
+
+Verified Python
+
+Verified Solidity
+
+Verified Node.js
+
+Verified Flutter
+
+Verified Unity
+
+Verified AI Engineer
+
+Verified Blockchain Developer
+
+⸻
+
+Community
+
+Create a developer community.
+
+Forums
+
+Questions
+
+Answers
+
+Discussions
+
+Programming Tips
+
+Open Source Projects
+
+Coding Challenges
+
+⸻
+
+Blog
+
+Modern blog.
+
+Categories
+
+Programming
+
+Artificial Intelligence
+
+Blockchain
+
+Career Advice
+
+Interview Preparation
+
+Remote Jobs
+
+Technology News
+
+Tutorials
+
+⸻
+
+Testimonials
+
+Beautiful animated testimonials.
+
+Use glass cards.
+
+Auto-scroll continuously.
+
+Five-star ratings.
+
+⸻
+
+Team
+
+Modern team section.
+
+Animated profile cards.
+
+Hover effects.
+
+Social links.
+
+Experience.
+
+Skills.
+
+⸻
+
+FAQ
+
+Beautiful accordion animation.
+
+⸻
+
+Contact
+
+Interactive contact page.
+
+Contact Form
+
+Google Maps
+
+Email
+
+Phone
+
+Social Media
+
+Calendar Booking
+
+Live Chat
+
+⸻
+
+Footer
+
+Wave animation.
+
+Newsletter signup.
+
+Quick links.
+
+Social media.
+
+Copyright.
+
+⸻
+
+Extra WOW Features
+
+Implement all of the following:
+
+• Animated custom cursor
+
+• Floating glowing blobs
+
+• Aurora animated background
+
+• Mouse movement parallax
+
+• Interactive 3D globe
+
+• Scroll progress indicator
+
+• Page transition animations
+
+• Skeleton loading screens
+
+• Loading animation
+
+• Animated counters
+
+• Animated graphs
+
+• Interactive timeline
+
+• Smooth reveal animations
+
+• Typing animation
+
+• Floating technology icons
+
+• Glassmorphism everywhere
+
+• Hover sound effects (optional)
+
+• Confetti animation after successful registration
+
+• Success animations
+
+• Dynamic shadows
+
+• Background particle engine
+
+• Dark/Light mode toggle
+
+• AI chatbot named “Kanti AI”
+
+• Keyboard shortcuts
+
+• SEO optimization
+
+• Accessibility optimization
+
+• Performance optimization
+
+• Progressive Web App support
+
+• Lazy loading
+
+• Image optimization
+
+• Responsive design
+
+• Cross-browser compatibility
+
+⸻
+
+Authentication
+
+Implement secure authentication using Supabase Auth or Clerk.
+
+Users should be able to
+
+Register
+
+Login
+
+Reset Password
+
+Verify Email
+
+Update Profile
+
+Upload Profile Picture
+
+⸻
+
+Database
+
+Use PostgreSQL with Prisma ORM.
+
+Create proper database models for
+
+Developers
+
+Recruiters
+
+Companies
+
+Jobs
+
+Applications
+
+Messages
+
+Notifications
+
+Projects
+
+Skills
+
+Badges
+
+Blog Posts
+
+Testimonials
+
+User Profiles
+
+⸻
+
+Admin Dashboard
+
+Create a powerful admin dashboard.
+
+Features include
+
+User Management
+
+Developer Management
+
+Recruiter Management
+
+Job Approval
+
+Analytics
+
+Traffic Reports
+
+Application Reports
+
+Content Management
+
+Blog Management
+
+Newsletter Management
+
+Support Tickets
+
+Site Settings
+
+⸻
+
+Performance
+
+Achieve excellent Lighthouse scores.
+
+Fast loading.
+
+Optimized images.
+
+Server-side rendering where appropriate.
+
+Excellent SEO.
+
+⸻
+
+Tech Stack
+
+Next.js
+
+React
+
+TypeScript
+
+Tailwind CSS
+
+Framer Motion
+
+GSAP
+
+Three.js
+
+React Three Fiber
+
+Prisma
+
+PostgreSQL
+
+Supabase
+
+Cloudinary
+
+OpenAI API
+
+Node.js
+
+Vercel Deployment
+
+⸻
+
+Final Goal
+
+The final product should feel like a premium Silicon Valley technology company—not a simple portfolio. Every animation, transition, layout, and interaction should communicate innovation, trust, and technical excellence. Visitors should immediately be impressed and feel confident hiring KantiTech or joining its developer network.
+
+The codebase should be clean, scalable, production-ready, fully documented, and easy to extend. Generate a complete full-stack application with all pages, components, authentication, database schema, dashboards, APIs, and responsive UI, ready for deployment.
