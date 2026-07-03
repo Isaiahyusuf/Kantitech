@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
+import logo from "../assets/kantitech-logo.png";
 
 const LINKS = [
   { label: "Home", href: "#home" },
@@ -36,11 +37,8 @@ export default function Navbar() {
           scrolled ? "glass-strong py-2 px-6 mx-4 lg:mx-auto" : ""
         }`}
       >
-        <a href="#home" className="flex items-center gap-2 font-semibold text-lg text-white">
-          <span className="w-8 h-8 rounded-lg bg-gradient-to-br from-violet-500 via-blue-500 to-cyan-400 flex items-center justify-center text-sm font-bold">
-            K
-          </span>
-          KantiTech
+        <a href="#home" className="flex items-center gap-2">
+          <img src={logo} alt="KantiTech" className="h-9 w-auto" />
         </a>
 
         <nav className="hidden lg:flex items-center gap-7 text-sm text-zinc-300">

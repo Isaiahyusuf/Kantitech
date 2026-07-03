@@ -1,4 +1,5 @@
 import { Github, Linkedin, Twitter } from "lucide-react";
+import logo from "../assets/kantitech-logo.png";
 
 export default function Footer() {
   return (
@@ -17,11 +18,8 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
           <div>
-            <a href="#home" className="flex items-center gap-2 font-semibold text-lg text-white">
-              <span className="w-8 h-8 rounded-lg bg-gradient-to-br from-violet-500 via-blue-500 to-cyan-400 flex items-center justify-center text-sm font-bold">
-                K
-              </span>
-              KantiTech
+            <a href="#home" className="flex items-center gap-2">
+              <img src={logo} alt="KantiTech" className="h-9 w-auto" />
             </a>
             <p className="text-sm text-zinc-500 mt-4 max-w-xs">
               Building software. Building careers. Building the future.

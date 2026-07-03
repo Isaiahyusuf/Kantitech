@@ -1,1 +1,2 @@
 - [lucide-react v1.x removed brand icons](lucide-react-brand-icons.md) — Github/Twitter/Linkedin exports gone in 1.x; pin to 0.462.0 if UI needs them.
+- [Railway deploy: single Express service serves built SPA](railway-single-service-deploy.md) — npm workspaces, prod static-serving + SSL toggles keyed off NODE_ENV.

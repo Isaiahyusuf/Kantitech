@@ -1,12 +1,18 @@
 import "dotenv/config";
 import express from "express";
 import cors from "cors";
+import path from "path";
+import { fileURLToPath } from "url";
 import { db } from "./db/client.js";
 import { developers, contactMessages } from "./db/schema.js";
 import { desc, eq } from "drizzle-orm";
 
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const isProduction = process.env.NODE_ENV === "production";
+
 const app = express();
 const PORT = Number(process.env.PORT) || 8000;
+const HOST = isProduction ? "0.0.0.0" : "localhost";
 
 app.use(cors());
 app.use(express.json());
@@ -80,6 +86,14 @@ app.post("/api/contact", async (req, res) => {
   }
 });
 
-app.listen(PORT, "localhost", () => {
-  console.log(`API server running at http://localhost:${PORT}`);
+if (isProduction) {
+  const clientDist = path.resolve(__dirname, "../../client/dist");
+  app.use(express.static(clientDist));
+  app.get(/^(?!\/api\/).*/, (_req, res) => {
+    res.sendFile(path.join(clientDist, "index.html"));
+  });
+}
+
+app.listen(PORT, HOST, () => {
+  console.log(`API server running at http://${HOST}:${PORT}`);
 });

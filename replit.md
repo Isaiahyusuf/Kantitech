@@ -21,10 +21,27 @@ and contact sections, plus a lightweight "Kanti AI" chat widget.
 
 - `client/` — Vite React app (dev server on port 5000, proxies `/api` to the
   backend).
-- `server/` — Express API (listens on `localhost:8000`, never exposed
-  directly to the user; only reachable through the Vite proxy).
-- Root `package.json` runs both via `concurrently` under the `npm run dev`
-  script, which is what the `Start application` workflow executes.
+- `server/` — Express API (listens on `localhost:8000` in dev; never exposed
+  directly to the user in dev, only reachable through the Vite proxy).
+- Root `package.json` is an npm workspaces root (`client`, `server`). It runs
+  both dev servers via `concurrently` under `npm run dev`, which is what the
+  `Start application` workflow executes. `npm run build` builds both
+  packages; `npm run start` runs the production server.
+
+## Deployment (Railway)
+
+- `railway.json` configures a Nixpacks build (`npm install && npm run build`)
+  and start command (`npm run start`), with a healthcheck at `/api/health`.
+- In production (`NODE_ENV=production`) the Express server binds to
+  `0.0.0.0:$PORT`, serves the built `client/dist` as static files, and
+  falls back to `client/dist/index.html` for any non-`/api` route (SPA
+  routing). In dev it still binds to `localhost` and Vite serves the client.
+- The Postgres pool enables `ssl: { rejectUnauthorized: false }` only when
+  `NODE_ENV=production`, since Railway's Postgres typically requires SSL for
+  external/managed connections but Replit's local Postgres does not.
+- Required Railway environment variables: `DATABASE_URL` (from Railway's
+  Postgres plugin), `NODE_ENV=production`. `PORT` is provided automatically
+  by Railway. See `.env.example` for the full list.
 
 ## Key Notes
 
